@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJK Quiz — Jujutsu Kaisen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="CSS/Style.css" />
+</head>
+<body>
+
+
+  <div class="bg-overlay"></div>
+  <canvas id="particles"></canvas>
+
+  <main class="quiz-wrapper">
+
+    
+    <section id="screen-start" class="screen active">
+      <div class="card start-card">
+        <div class="curse-mark">呪</div>
+        <h1 class="title">JUJUTSU<br/><span>KAISEN</span></h1>
+        <p class="subtitle">Teste seus conhecimentos sobre o mundo das maldições</p>
+        <div class="stats-row">
+          <div class="stat"><span id="best-score">—</span><small>Melhor pontuação</small></div>
+          <div class="stat"><span>6</span><small>Perguntas</small></div>
+        </div>
+        <button id="btn-start" class="btn btn-primary">Iniciar Quiz</button>
+      </div>
+    </section>
+
+  
+    <section id="screen-quiz" class="screen">
+      <div class="card quiz-card">
+        
+        <div class="quiz-header">
+          <div class="progress-bar-wrap">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+          <div class="quiz-meta">
+            <span id="question-counter" class="counter">1 / 6</span>
+            <span id="score-live" class="score-live">✦ 0</span>
+          </div>
+        </div>
+
+        
+        <div class="question-area">
+          <p id="question-text" class="question-text"></p>
+        </div>
+
+        
+        <div id="options-grid" class="options-grid"></div>
+
+      
+        <div id="feedback" class="feedback hidden"></div>
+
+        
+        <div class="quiz-footer">
+          <button id="btn-explain" class="btn btn-ghost">Ver explicação</button>
+          <button id="btn-next" class="btn btn-primary hidden">Próxima →</button>
+        </div>
+        <div id="explanation-box" class="explanation-box hidden"></div>
+      </div>
+    </section>
+
+    
+    <section id="screen-result" class="screen">
+      <div class="card result-card">
+        <div id="result-icon" class="result-icon">🏆</div>
+        <h2 id="result-title" class="result-title"></h2>
+        <p id="result-subtitle" class="result-subtitle"></p>
+        <div class="score-ring-wrap">
+          <svg class="score-ring" viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="50"/>
+            <circle id="ring-fill" class="ring-fill" cx="60" cy="60" r="50"
+              stroke-dasharray="314" stroke-dashoffset="314"/>
+          </svg>
+          <div class="score-center">
+            <span id="final-score">0</span>
+            <small>/ 6</small>
+          </div>
+        </div>
+        <div id="answers-review" class="answers-review"></div>
+        <div class="result-actions">
+          <button id="btn-restart" class="btn btn-primary">Tentar Novamente</button>
+          <button id="btn-share" class="btn btn-ghost">Compartilhar</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="JS/JS.js"></script>
+</body>
+</html>
